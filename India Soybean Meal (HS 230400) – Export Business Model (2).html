@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>India Soybean Meal (HS 230400) – Export Business Model</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--tx:#1c1f1a;--mu:#5f655b;--ac:#2f6b3a;--ln:#dcdad0;--bad:#b3261e;--ok:#2f6b3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14170f;--card:#1e2218;--tx:#ecefe6;--mu:#a1a898;--ac:#7bc486;--ln:#343a2b;--bad:#ff8a80;--ok:#7bc486;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14170f;--card:#1e2218;--tx:#ecefe6;--mu:#a1a898;--ac:#7bc486;--ln:#343a2b;--bad:#ff8a80;--ok:#7bc486;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:1100px;margin:auto}h1{font-size:22px;margin:0 0 4px}header p{margin:0;color:var(--mu);font-size:13px}
+main{max-width:1100px;margin:auto;padding:8px 16px 40px;display:grid;gap:14px}
+.sum{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border:1px solid var(--ac);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.sum small,.k small{display:block;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.04em}.sum b{font-size:17px}
+section{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px}
+h2{font-size:16px;margin:0 0 8px}h2 span{color:var(--ac)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 18px}
+label{display:block;font-size:13px;color:var(--mu)}label b{color:var(--tx);float:right}
+input[type=range]{width:100%;accent-color:var(--ac)}input[type=number]{width:100%;padding:6px 8px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid var(--ln);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--mu);font-weight:600}
+tr.top td{font-weight:700;color:var(--ac)}.bar{display:inline-block;height:8px;background:var(--ac);border-radius:4px;vertical-align:middle}
+.note{font-size:12px;color:var(--mu);margin:8px 0 0}.bad{color:var(--bad)}.ok{color:var(--ok)}ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:6px 0}.k div{border:1px solid var(--ln);border-radius:8px;padding:8px}.k b{font-size:17px}
+</style></head><body>
+<header><h1>India Soybean Meal (oil-cake) – Export Business Model</h1>
+<p>HS 230400 · Agri &amp; Food · Ishaan Agarwal · Trade Analytics individual assignment. Data: Trade Map downloads (2016–2025) and ITC MacMap. Change any input and every panel recalculates.</p></header>
+<main>
+<div class="sum" id="sum"></div>
+
+<section><h2><span>1.</span> Product and code</h2>
+<p style="margin:0">HS 2304 / 230400: oilcake and other solid residues from the extraction of soya-bean oil (soybean meal). A high-protein ingredient sold in bulk to feed mills for poultry, pig, dairy and aqua feed. India’s edge is a non-GM, certified-spec meal sold at a premium, not low price.</p></section>
+
+<section><h2><span>2.</span> Does India have an edge?</h2><div class="k" id="edge"></div>
+<div class="g">
+<label>India exports of 230400, 2025 (US$ M)<input type="number" id="ie" value="707.1"></label>
+<label>World exports of 230400, 2025 (US$ M)<input type="number" id="we" value="28221"></label>
+<label>India total goods exports, 2025 (US$ M)<input type="number" id="it" value="446552"></label>
+<label>World total goods exports, 2025 (US$ M)<input type="number" id="wt" value="25472503"></label></div>
+<div class="tw"><table id="uv"></table></div>
+<p class="note">Trade Map: India was #5 in 2023 ($1,116M, 3.7% share, RCA 2.0) and #6 in 2025, behind Argentina ($8.2B), Brazil ($7.9B), USA ($4.9B), Netherlands ($1.1B) and Germany ($0.7B). Top 3 rivals by export similarity (destination overlap, all products): Brazil 53.8, Argentina 47.6, USA 47.6. India unit values are from each importer’s 2025 file.</p></section>
+
+<section><h2><span>3.</span> Which market first? Weighted scorecard</h2>
+<div class="g" id="wts"></div>
+<div class="tw"><table id="sc"></table></div>
+<p class="note" id="rob"></p>
+<p class="note">Shortlist = India’s five largest 2025 destinations with MacMap data (Trade Map; MacMap, ITC). Scale = India’s 2025 sales; momentum = change in India’s sales 2020–25; tariff = rate India pays; regulatory = number of import measures. Tariff and regulatory scores are inverted (lower is better).</p></section>
+
+<section><h2><span>4.</span> How much in year 1? Bottom-up vs top-down</h2>
+<div class="g">
+<label>Units a week (tonnes)<b id="wkv"></b><input type="range" id="wk" min="100" max="2000" step="50" value="400"></label>
+<label>Weeks of supply<b id="wksv"></b><input type="range" id="wks" min="4" max="52" value="26"></label>
+<label>Top-down: share of market imports (%)<b id="shv"></b><input type="range" id="sh" min="0.1" max="5" step="0.1" value="0.4"></label></div>
+<div class="k" id="vol"></div>
+<p class="note">Germany imported 2.77 Mt of 230400 in 2025 ($1,156M, $417/t) and India already supplies 351 kt (14.7%). Only Germany has an import file, so top-down is shown for Germany.</p></section>
+
+<section><h2><span>5.</span> Money and risk</h2>
+<div class="g">
+<label>Price, FOB (US$/t)<b id="prv"></b><input type="range" id="pr" min="380" max="650" step="5" value="450"></label>
+<label>Cost per tonne (US$/t)<b id="cov"></b><input type="range" id="co" min="350" max="600" step="5" value="415"></label>
+<label>Fixed costs, year 1 (US$)<b id="fxv"></b><input type="range" id="fx" min="0" max="800000" step="10000" value="220000"></label></div>
+<div class="k" id="money"></div>
+<h2 style="margin-top:12px">Stress test (pessimistic scenarios)</h2>
+<div class="tw"><table id="st"></table></div>
+<p class="note">Base price is set so that FOB plus about $45/t freight is near India’s 2025 realised price into Germany ($483/t). Cost per tonne = beans net of oil credit, crushing, handling and port. Scenario B copies a 2026-style bean price spike. Fixed costs = certification, traceability set-up, buyer development, working-capital interest.</p></section>
+
+<section><h2><span>6.</span> Can we get in? Access and plan</h2>
+<div class="g"><label>Freight to market (US$/t)<input type="number" id="fr" value="45"></label>
+<label>Rival CIF benchmark (US$/t, Brazil into Germany 2025)<input type="number" id="rv" value="366"></label>
+<label>India realised CIF into Germany 2025 (US$/t)<input type="number" id="ir" value="483"></label></div>
+<div class="tw"><table id="ac"></table></div>
+<div class="k" id="land"></div>
+<h3 style="font-size:14px;margin:10px 0 0" id="nt">Non-tariff measures</h3><ul id="ntm"></ul>
+<ul id="plan"></ul>
+<p class="note">MacMap: no trade remedy applies to Indian 230400 in any of the five markets. Rival tariffs equal MFN where no preference was shown; EU applies 0% MFN to all origins.</p></section>
+</main>
+<script>
+// Trade Map 2025 + MacMap. s=India sales $M 2025, d=change 2020-25 $M, t=India tariff %, mfn=%, n=NTM count, ntm=top 3 measures
+const M=[
+{n:"Germany",s:130.6,d:122.4,t:0,mfn:0,n2:29,imp:2770,ntm:["SPS: certification (A830 ×3), testing (A820 ×2), microbiological and hygiene criteria","TBT: labelling (B310 ×3, A310 ×2) incl. feed labelling","Licensing: E100 import licensing, E123 environmental licensing; EUDR traceability applies from 30 Dec 2026"],lg:"Kandla/Mundra/JNPT to Hamburg or Rotterdam, about $45/t; Red Sea or Gulf disruption adds days and insurance.",fb:"France (same EU rules) or Bangladesh (lightest rules)"},
+{n:"France",s:73.6,d:33.2,t:0,mfn:0,n2:29,imp:null,ntm:["SPS: certification (A830 ×3), testing (A820 ×2)","TBT: labelling (B310 ×3)","Licensing: E100, E123; EUDR from 30 Dec 2026"],lg:"West-coast India to Atlantic or Mediterranean ports, about $45/t.",fb:"Germany (same EU rules)"},
+{n:"Nepal",s:71.9,d:13.0,t:6,mfn:10,n2:7,imp:null,ntm:["TBT: authorization (B140) and conformity assessment (B800)","Payment: foreign-exchange allocation (G390 ×4)","Payment terms for imports (G400)"],lg:"Land route via Raxaul/Birgunj, short but dependent on border and transit rules.",fb:"Bangladesh"},
+{n:"Bangladesh",s:66.9,d:27.6,t:0,mfn:0,n2:3,imp:null,ntm:["SPS: special authorization (A140)","TBT: labelling (B310)","SPS: labelling (A310)"],lg:"Haldia/Kolkata to Chattogram or Mongla by sea, about $30/t, or land route.",fb:"Nepal or Germany"},
+{n:"Kenya",s:43.6,d:43.2,t:10,mfn:10,n2:20,imp:null,ntm:["SPS: import authorization (A14 ×4), inspection (A84 ×2), prohibitions (A11)","Licensing: E12 licensing for non-economic reasons","Customs: specified port of entry (C3)"],lg:"Mundra/Kandla to Mombasa, about $55/t.",fb:"Bangladesh"}];
+const W=[30,25,20,25],ALT=[15,15,30,40],LB=["Scale (India sales)","Momentum","Tariff openness","Light regulation"];
+const $=i=>document.getElementById(i),f=(x,d=0)=>Number(x).toLocaleString("en-US",{maximumFractionDigits:d}),usd=x=>(x<0?"-":"")+"$"+f(Math.abs(x));
+let scen=[{n:"A: weak price, lost buyers",p:-10,v:-25,c:0},{n:"B: bean-cost spike",p:-5,v:-10,c:12}];
+$("wts").innerHTML=LB.map((l,i)=>`<label>${l} weight<b id="wv${i}"></b><input type="range" id="w${i}" min="0" max="100" value="${W[i]}"></label>`).join("");
+function nm(a,inv){const lo=Math.min(...a),hi=Math.max(...a);return a.map(x=>(inv?hi-x:x-lo)/(hi-lo||1))}
+const N=[nm(M.map(m=>m.s)),nm(M.map(m=>m.d)),nm(M.map(m=>m.t),1),nm(M.map(m=>m.n2),1)];
+const score=w=>{const t=w.reduce((a,b)=>a+b,0)||1;return M.map((m,j)=>100*w.reduce((s,x,i)=>s+x*N[i][j],0)/t)};
+function run(){
+const w=W.map((_,i)=>+$("w"+i).value);w.forEach((x,i)=>$("wv"+i).textContent=x);
+const s=score(w),s2=score(ALT),o=[...s.keys()].sort((a,b)=>s[b]-s[a]),o2=[...s2.keys()].sort((a,b)=>s2[b]-s2[a]),top=M[o[0]];
+$("sc").innerHTML="<tr><th>Market</th><th>India sales $M</th><th>Change 20–25 $M</th><th>Tariff (India / MFN)</th><th>Measures</th><th>Score</th><th>Alt weights</th></tr>"+o.map((j,r)=>{const m=M[j];return`<tr class="${r?"":"top"}"><td>${r+1}. ${m.n}</td><td>${f(m.s,1)}</td><td>${m.d>0?"+":""}${f(m.d,1)}</td><td>${m.t}% / ${m.mfn}%</td><td>${m.n2}</td><td>${f(s[j],1)} <span class="bar" style="width:${s[j]*.6}px"></span></td><td>${f(s2[j],1)}</td></tr>`}).join("");
+$("rob").innerHTML=`Robustness: alternative access-heavy weights (scale 15 / momentum 15 / tariff 30 / regulation 40) rank <b>${M[o2[0]].n}</b> first, ${M[o2[1]].n} second. `+(o2[0]==o[0]?'<span class="ok">The choice holds under both weight sets.</span>':`<span class="bad">The choice flips: ${top.n} wins on scale and momentum, ${M[o2[0]].n} on easy access.</span>`);
+// edge
+const ie=+$("ie").value,we=+$("we").value,rca=(ie/$("it").value)/(we/$("wt").value);
+$("edge").innerHTML=`<div><small>India exports 2025</small><b>$${f(ie)}M</b></div><div><small>World share · rank</small><b>${f(100*ie/we,1)}% · #6</b></div><div><small>RCA</small><b class="${rca>1?"ok":"bad"}">${f(rca,2)}</b></div><div><small>Change 2023–25</small><b class="bad">${f(100*(ie/1115.7-1),0)}%</b></div>`;
+const U=[["Germany",483,417],["Netherlands",544,397],["USA",692,653]];
+$("uv").innerHTML="<tr><th>India unit value vs importer average, 2025</th><th>India $/t</th><th>Importer avg $/t</th><th>Premium</th></tr>"+U.map(u=>`<tr><td>${u[0]}</td><td>${u[1]}</td><td>${u[2]}</td><td class="ok">+${f(100*(u[1]/u[2]-1),0)}%</td></tr>`).join("");
+// volume
+$("wkv").textContent=f($("wk").value)+" t";$("wksv").textContent=$("wks").value;$("shv").textContent=$("sh").value+"%";
+const vol=$("wk").value*$("wks").value,td=top.imp?top.imp*1000*$("sh").value/100:null;
+$("vol").innerHTML=`<div><small>Bottom-up volume</small><b>${f(vol)} t</b></div><div><small>${top.n} imports 2025</small><b>${top.imp?f(top.imp/1000,2)+" Mt":"n/a"}</b></div><div><small>Top-down volume</small><b>${td?f(td)+" t":"n/a"}</b></div><div><small>Bottom-up ÷ top-down</small><b class="${td&&vol/td>1.3?"bad":"ok"}">${td?f(vol/td,2)+"×":"n/a"}</b></div>`;
+// money
+const P=+$("pr").value,C=+$("co").value,F=+$("fx").value;$("prv").textContent="$"+P;$("cov").textContent="$"+C;$("fxv").textContent=usd(F);
+const pf=(p,c,v)=>v*(p-c)-F,rev=vol*P,prof=pf(P,C,vol),be=P>C?F/(P-C):Infinity,bep=C+F/vol;
+const res=scen.map(x=>pf(P*(1+x.p/100),C*(1+x.c/100),vol*(1+x.v/100))),worst=Math.min(prof,...res);
+$("money").innerHTML=`<div><small>Revenue</small><b>${usd(rev)}</b></div><div><small>Profit</small><b class="${prof<0?"bad":"ok"}">${usd(prof)}</b></div><div><small>Margin per tonne</small><b>${usd(P-C)}</b></div><div><small>Break-even volume</small><b>${isFinite(be)?f(be)+" t":"n/a"}</b></div><div><small>Break-even price</small><b>$${f(bep)}/t</b></div>`;
+$("st").innerHTML="<tr><th>Scenario</th><th>Price %</th><th>Volume %</th><th>Cost %</th><th>Profit</th></tr>"+scen.map((x,i)=>`<tr><td>${x.n}</td>${["p","v","c"].map(k=>`<td><input type="number" style="width:64px" value="${x[k]}" onchange="scen[${i}].${k}=+this.value;run()"></td>`).join("")}<td class="${res[i]<0?"bad":"ok"}">${usd(res[i])}</td></tr>`).join("");
+// access
+if(top.n!==window._m){$("fr").value=top.n=="Bangladesh"?30:top.n=="Kenya"?55:top.n=="Nepal"?20:45;window._m=top.n}
+const fr=+$("fr").value,rv=+$("rv").value,ir=+$("ir").value,land=P+fr;
+$("ac").innerHTML="<tr><th>Market</th><th>MFN %</th><th>India %</th><th>Rivals %</th><th>Measures</th><th>Remedies</th></tr>"+M.map(m=>`<tr class="${m.n==top.n?"top":""}"><td>${m.n}</td><td>${m.mfn}</td><td>${m.t}</td><td>${m.mfn}</td><td>${m.n2}</td><td>None</td></tr>`).join("");
+$("land").innerHTML=`<div><small>Our landed price (${top.n})</small><b>$${f(land)}/t</b></div><div><small>vs Brazil benchmark</small><b class="${land/rv>1.15?"bad":"ok"}">${land/rv>=1?"+":""}${f(100*(land/rv-1),0)}%</b></div><div><small>vs India realised 2025</small><b class="${land/ir>1.05?"bad":"ok"}">${land/ir>=1?"+":""}${f(100*(land/ir-1),0)}%</b></div>`;
+$("nt").textContent="Top 3 non-tariff measures, "+top.n;$("ntm").innerHTML=top.ntm.map(x=>`<li>${x}</li>`).join("");
+$("plan").innerHTML=`<li><b>Logistics:</b> ${top.lg}</li><li><b>Plan B:</b> if ${top.n} tightens or price moves above the buyer’s premium, shift volume to ${top.fb}. ${land/ir>1.05?"Current price is above India’s 2025 realised level, so sell only against contracts with a price floor.":"Price is near India’s 2025 realised level, so contract volume ahead of the season."}</li>`;
+$("sum").innerHTML=[["Chosen market",top.n],["Volume",f(vol)+" t"],["Revenue",usd(rev)],["Profit",usd(prof)],["Break-even",isFinite(be)?f(be)+" t":"n/a"],["Worst-case profit",usd(worst)]].map(([a,b])=>`<div><small>${a}</small><b${(a=="Profit"&&prof<0)||(a=="Worst-case profit"&&worst<0)?' class="bad"':""}>${b}</b></div>`).join("");
+}
+document.querySelectorAll("input").forEach(e=>e.addEventListener("input",run));run();
+</script></body></html>
